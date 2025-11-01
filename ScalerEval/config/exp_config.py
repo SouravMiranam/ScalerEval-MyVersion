@@ -7,7 +7,8 @@ class Config:
         self.locust_load_dist = '1'
 
         # Prometheus config
-        self.prom_url=f'http://192.168.31.130:30001'
+        self.prom_url = "http://ab97ca569d928493fb82cd3b0ce126f2-1470601713.us-east-1.elb.amazonaws.com"
+
 
         # Kubernetes config
         self.kube_config = './config/kube.yaml'

@@ -19,7 +19,7 @@ Vue.config.productionTip = false
 // });
 
 const axiosInstance2 = axios.create({
-  baseURL: 'http://127.0.0.1:10001' // 这是关键！你的Kubernetes API后端地址
+  baseURL: 'http://ad2bec846bd1042b4949306488824dbc-1988413461.us-east-1.elb.amazonaws.com' // 这是关键！你的Kubernetes API后端地址
 });
 
 // 使用 Element UI
